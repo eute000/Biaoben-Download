@@ -5,8 +5,7 @@
 
 <p align="center">
   <strong>一键带图提问，原图留在旁边。</strong><br>
-  不用另存图片，也不用切换应用。<br>
-  <a href="https://raw.githubusercontent.com/eute000/Biaoben-Download/main/media/biaoben.mp4">下载宣传片《把好奇截下来》</a><br><sub>58 秒 · 1080p · 44 MB</sub>
+  不用另存图片，也不用切换应用。
 </p>
 
 <p align="center">
@@ -43,7 +42,7 @@
 
 </details>
 
-[![点击下载宣传片。示例问题「这是羽毛吗？」与蓝闪蝶图放在一起，便于对照。](assets/ask-ai.jpg)](https://raw.githubusercontent.com/eute000/Biaoben-Download/main/media/biaoben.mp4)
+![示例问题「这是羽毛吗？」与蓝闪蝶图放在一起，便于对照。](assets/ask-ai.jpg)
 
 *交互示意基于 0.5.0 内测版重建。蓝闪蝶为生成式概念图，回答为示例。*
 

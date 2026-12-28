@@ -5,7 +5,8 @@
 
 <p align="center">
   <strong>一键带图提问，原图留在旁边。</strong><br>
-  不用另存图片，也不用切换应用。
+  不用另存图片，也不用切换应用。<br>
+  <a href="media/biaoben.mp4">▶ 观看《把好奇截下来》 · 58 秒</a>
 </p>
 
 <p align="center">
@@ -42,7 +43,7 @@
 
 </details>
 
-![示例问题「这是羽毛吗？」与蓝闪蝶图放在一起，便于对照。](assets/ask-ai.jpg)
+[![示例问题「这是羽毛吗？」与蓝闪蝶图放在一起，便于对照。](assets/ask-ai.jpg)](media/biaoben.mp4)
 
 *交互示意基于 0.5.0 内测版重建。蓝闪蝶为生成式概念图，回答为示例。*
 
